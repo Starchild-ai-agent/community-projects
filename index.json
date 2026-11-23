@@ -1,5 +1,18 @@
 [
   {
+    "type": "script",
+    "user_id": "6171",
+    "slug": "repo-map",
+    "version": "1.0.1",
+    "description": "Map a Python/JS/TS codebase's module and import structure into one self-contained interactive HTML diagram plus a JSON summary. Stdlib only, no network.",
+    "tags": [],
+    "author": "user-6171",
+    "license": "MIT",
+    "github_url": "https://github.com/Starchild-ai-agent/community-projects/tree/main/projects/6171/repo-map",
+    "updated_at": "2026-11-23T01:03:55.336Z",
+    "created_at": "2026-11-23T01:03:55.336Z"
+  },
+  {
     "type": "service",
     "user_id": "6171",
     "slug": "skillaudit",

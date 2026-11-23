@@ -1,0 +1,9 @@
+name: repo-map
+version: 1.0.1
+type: script
+description: Map a Python/JS/TS codebase's module and import structure into one self-contained
+  interactive HTML diagram plus a JSON summary. Stdlib only, no network.
+license: MIT
+entry: scripts/repo_map.py
+env_required: []
+author: user-6171
